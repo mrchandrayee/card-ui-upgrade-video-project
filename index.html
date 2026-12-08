@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f4f8">
+<title>Beginner to Pro Card UI Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>BEGINNER TO PRO<br>CARD UI DESIGN</h1>
+  </header>
+
+  <section class="comparison" aria-label="Basic and pro product cards">
+    <div class="example">
+      <h2>BASIC DESIGN</h2>
+      <article class="beginner-card">
+        <div class="product-image"><img src="assets/earbuds-product.jpg" alt="White wireless earbuds in charging case"></div>
+        <div class="beginner-content">
+          <h3>AirPods Pro</h3>
+          <p>Wireless earbuds with noise cancellation.</p>
+          <strong class="basic-price">$249</strong>
+          <button class="basic-cta" type="button">Buy Now</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="example">
+      <h2>PRO DESIGN</h2>
+      <article class="pro-card">
+        <div class="pro-image">
+          <img src="assets/earbuds-product.jpg" alt="White wireless earbuds in charging case">
+          <span class="trending"><span>◉</span> Trending</span>
+          <button class="favorite" type="button" aria-label="Add to favorites" aria-pressed="false"><span>♡</span></button>
+        </div>
+        <div class="pro-content">
+          <div class="product-title-row"><h3>AirPods Pro</h3><strong>$249</strong></div>
+          <p class="description">Adaptive audio with immersive sound.</p>
+          <div class="metrics">
+            <span class="metric"><b class="star">★</b> 4.8</span>
+            <span class="metric"><b class="bolt">ϟ</b> 2.1k Sales</span>
+          </div>
+          <button class="cart-cta" type="button"><span aria-hidden="true">♙</span> Add To Cart</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="source-notes">
+    <p>SMALL DESIGN CHANGES<br>BIG UI IMPACT 🚀</p>
+    <span>Hover the pro card, save it, or add it to your cart.</span>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>PRODUCT CARD UI · BEGINNER VS PRO</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
